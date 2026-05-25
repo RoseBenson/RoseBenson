@@ -74,7 +74,7 @@ A **JavaScript** finance analysis tool that processes and analyses financial dat
 ## Get In Touch
 
 - [GitHub Profile](https://github.com/RoseBenson)
-- 🌐 Check out my live projects above and some more below!
+- Check out my live projects above and some more below!
 
 ---
 
