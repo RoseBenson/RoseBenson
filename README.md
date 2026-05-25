@@ -1,4 +1,4 @@
-# Hi there, I'm Rose Benson 👋
+# Hi there, I'm Rose Benson 
 
 I'm a **Software & DevOps Engineer** with expertise in AI Delivery. I am passionate about managing, building and maintaining clean, functional, and user-friendly applications.
 ---
@@ -14,7 +14,7 @@ I'm a **Software & DevOps Engineer** with expertise in AI Delivery. I am passion
 
 ---
 
-## 🗂️ Some of My Personal Projects
+## Some of My Personal Projects
 
 ### [Weather Dashboard App](https://github.com/RoseBenson/weatherdashboardapp)
 A dynamic weather dashboard application built with **JavaScript**. Provides real-time weather data in an easy-to-read interface.
