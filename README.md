@@ -1,6 +1,6 @@
 # Hi there, I'm Rose Benson 👋
 
-I'm a **Software & DevOps Engineer** passionate about building and maintaining clean, functional, and user-friendly applications.
+I'm a **Software & DevOps Engineer** with expertise in AI Delivery, passionate about building and maintaining clean, functional, and user-friendly applications.
 ---
 
 ## About Me
