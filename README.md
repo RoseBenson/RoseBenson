@@ -1,14 +1,14 @@
 # Hi there, I'm Rose Benson 
 
-I'm a **Software & DevOps Engineer** with expertise in AI Delivery. I am passionate about managing, building and maintaining clean, functional, and user-friendly applications.
+I'm a **Software, AI & DevOps Engineer** with executive expertise in AI Delivery. I am passionate about managing, building and maintaining clean, functional, and user-friendly applications; with a focus on providing technological solutions for teams and companies.
 ---
 
 ## About Me
 
-- Continuously growing my skills in modern languages, AI intergration and modern software development
-- DevOps enthusiast 
-- I love creating intuitive UI/UX experiences
-- Most Interested in **web security** , **SRE** , **Machine Learning** and best practices
+- Continuously growing my skills in modern technology, best practices, AI integrations and modern engineering developments.
+- New World technology and AI enthusiast 
+- I love creating intuitive UI/UX experiences that are personal to multi industry work flows
+- Most Interested in **AI Delivery** , **SRE & DevOps** , **Machine Learning** and best practices
 - I build real-world projects to sharpen my craft
 - Open to collaborations and new opportunities!
 
@@ -45,7 +45,7 @@ A **JavaScript** finance analysis tool that processes and analyses financial dat
 
 ---
 
-## Skills & Technologies
+## Some Skills & Technologies
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
