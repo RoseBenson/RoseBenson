@@ -9,7 +9,7 @@ I'm a **Software, AI & DevOps Engineer** with executive expertise in AI Delivery
 - New World technology and AI enthusiast 
 - I love creating intuitive UI/UX experiences that are personal to multi industry work flows
 - Most Interested in **AI Delivery** , **SRE & DevOps** , **Machine Learning** and best practices
-- I build real-world projects to sharpen my craft, and my recent work is **private by design** (nothing leaves the user's device), **accessible** and **tested end to end**
+- I build real world technical solutions for teams, companies and people, to streamline their processes, and my recent work is **private by design** (nothing leaves the user's device), **accessible** and **tested end to end**
 - Open to collaborations and new opportunities!
 
 ---
@@ -18,11 +18,11 @@ I'm a **Software, AI & DevOps Engineer** with executive expertise in AI Delivery
 
 Two collections hold my recent work. Every app opens straight in the browser, with nothing to install and no sign-up, and each repository links to a live demo.
 
-### 🎓 [Education Technology Solutions](https://github.com/RoseBenson/edtech-solutions)
+### [Education Technology Solutions](https://github.com/RoseBenson/edtech-solutions)
 **Four apps for schools, teachers and young learners:** a lesson planner, a marking and feedback assistant, a children's reading buddy and a quiz-and-revision game builder. They save teachers time on planning, marking and preparation, help children learn to read, and make revision more engaging. The apps can pass work to one another, for example a Rally quiz opens in Scaffold as a printable question set.
 **Built with:** JavaScript (ES modules), HTML5, CSS3, installable offline apps (PWA and service workers), browser storage (localStorage and IndexedDB), a strict content-security policy, rule-based text analysis in place of AI services, a QR-code encoder written from scratch, and automated accessibility and end-to-end testing.
 
-### 🧰 [App Showcase](https://github.com/RoseBenson/app-showcase)
+### [App Showcase - Different industries](https://github.com/RoseBenson/app-showcase)
 **Nine apps beyond education:** a creator's studio (Verve), a book club planner (Marginalia), a decision journal (Hindsight), compliance records for small venues (Daybook), a virtual AI solutions architect (Blueprint), a monitor for changes to official health guidance (Guidewatch), a sourced women's health guide (Cadence), a video, photo and document editor (Transformer) and a library idle game (Booking It). They show planning, decision-making, compliance, health information, AI solution design and creative tools, and are for individuals, small businesses and teams.
 **Built with:** JavaScript, TypeScript, React, Vite, Node.js, GitHub Actions for scheduled jobs and automated tests and deployment, GitHub Pages hosting, local-first storage, Canvas and browser media APIs, and the same accessibility testing.
 
@@ -74,7 +74,6 @@ Two collections hold my recent work. Every app opens straight in the browser, wi
 ## GitHub Stats
 
 <p>
-  <img alt="Rose's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=RoseBenson&show_icons=true&theme=radical&include_all_commits=true" height="170" />
   <img alt="Rose's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoseBenson&layout=compact&theme=radical&langs_count=8" height="170" />
 </p>
 
@@ -83,7 +82,7 @@ Two collections hold my recent work. Every app opens straight in the browser, wi
 ## Get In Touch
 
 - [GitHub Profile](https://github.com/RoseBenson)
-- [Education Technology Solutions](https://github.com/RoseBenson/edtech-solutions)
+- [Education Technology Solutions Selection](https://github.com/RoseBenson/edtech-solutions)
 - [App Showcase](https://github.com/RoseBenson/app-showcase)
 - Every app has a live demo, so you can try the work before we talk.
 
