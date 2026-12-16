@@ -1,6 +1,6 @@
 # Hi there, I'm Rose Benson 
 
-I'm a **Software, AI & DevOps Engineer** with executive expertise in AI Delivery. I am passionate about managing, building and maintaining clean, functional, and user-friendly applications; with a focus on providing technological solutions for teams and companies.
+I'm a **Software, AI & DevOps Engineer** with executive expertise in Applied AI Solutions Delivery. I am passionate about managing, building and maintaining clean, functional, and user-friendly applications; with a focus on providing technological solutions for teams and companies.
 ---
 
 ## About Me
@@ -8,7 +8,7 @@ I'm a **Software, AI & DevOps Engineer** with executive expertise in AI Delivery
 - Continuously growing my skills in modern technology, best practices, AI integrations and modern engineering developments.
 - New World technology and AI enthusiast 
 - I love creating intuitive UI/UX experiences that are personal to multi industry work flows
-- Most Interested in **AI Delivery** , **SRE & DevOps** , **Machine Learning** and best practices
+- Most Interested in **AI Delivery** , **Deployment & DevOps** , **Machine Learning** and best practices
 - I build real world technical solutions for teams, companies and people, to streamline their processes, and my recent work is **private by design** (nothing leaves the user's device), **accessible** and **tested end to end**
 - Open to collaborations and new opportunities!
 
@@ -23,7 +23,7 @@ Two collections hold my recent work. Every app opens straight in the browser, wi
 
 **Built with:** JavaScript (ES modules), HTML5, CSS3, installable offline apps (PWA and service workers), browser storage (localStorage and IndexedDB), a strict content-security policy, rule-based text analysis in place of AI services, a QR-code encoder written from scratch, and automated accessibility and end-to-end testing.
 
-### [App Showcase - Different industries](https://github.com/RoseBenson/app-showcase)
+### [App Showcase - Different industries & Open Source Apps](https://github.com/RoseBenson/app-showcase)
 **Nine apps beyond education:** a creator's studio (Verve), a book club planner (Marginalia), a decision journal (Hindsight), compliance records for small venues (Daybook), a virtual AI solutions architect (Blueprint), a monitor for changes to official health guidance (Guidewatch), a sourced women's health guide (Cadence), a video, photo and document editor (Transformer) and a library idle game (Booking It). They show planning, decision-making, compliance, health information, AI solution design and creative tools, and are for individuals, small businesses and teams.
 
 **Built with:** JavaScript, TypeScript, React, Vite, Node.js, GitHub Actions for scheduled jobs and automated tests and deployment, GitHub Pages hosting, local-first storage, Canvas and browser media APIs, and the same accessibility testing.
