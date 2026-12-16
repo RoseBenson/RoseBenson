@@ -1,6 +1,6 @@
 # Hi there, I'm Rose Benson 
 
-I'm a **Software, AI & DevOps Engineer** with executive expertise in Applied AI Solutions Delivery. I am passionate about managing, building and maintaining clean, functional, and user-friendly applications; with a focus on providing technological solutions for teams and companies.
+I'm a **Software, AI & Forward Deployment Engineer** with executive expertise in Applied AI Solutions Delivery. I am passionate about managing, building and maintaining clean, functional, and user-friendly applications; providing ideas from discovery to long term adoption, with a focus on providing technological solutions for teams and companies.
 ---
 
 ## About Me
@@ -8,7 +8,7 @@ I'm a **Software, AI & DevOps Engineer** with executive expertise in Applied AI 
 - Continuously growing my skills in modern technology, best practices, AI integrations and modern engineering developments.
 - New World technology and AI enthusiast 
 - I love creating intuitive UI/UX experiences that are personal to multi industry work flows
-- Most Interested in **AI Delivery** , **Deployment & DevOps** , **Machine Learning** and best practices
+- Most Interested in **AI Delivery** , **Deployment & Solutions Architecture** , **Machine Learning** and best practices
 - I build real world technical solutions for teams, companies and people, to streamline their processes, and my recent work is **private by design** (nothing leaves the user's device), **accessible** and **tested end to end**
 - Open to collaborations and new opportunities!
 
