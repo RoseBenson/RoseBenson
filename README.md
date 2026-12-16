@@ -20,10 +20,12 @@ Two collections hold my recent work. Every app opens straight in the browser, wi
 
 ### [Education Technology Solutions](https://github.com/RoseBenson/edtech-solutions)
 **Four apps for schools, teachers and young learners:** a lesson planner, a marking and feedback assistant, a children's reading buddy and a quiz-and-revision game builder. They save teachers time on planning, marking and preparation, help children learn to read, and make revision more engaging. The apps can pass work to one another, for example a Rally quiz opens in Scaffold as a printable question set.
+
 **Built with:** JavaScript (ES modules), HTML5, CSS3, installable offline apps (PWA and service workers), browser storage (localStorage and IndexedDB), a strict content-security policy, rule-based text analysis in place of AI services, a QR-code encoder written from scratch, and automated accessibility and end-to-end testing.
 
 ### [App Showcase - Different industries](https://github.com/RoseBenson/app-showcase)
 **Nine apps beyond education:** a creator's studio (Verve), a book club planner (Marginalia), a decision journal (Hindsight), compliance records for small venues (Daybook), a virtual AI solutions architect (Blueprint), a monitor for changes to official health guidance (Guidewatch), a sourced women's health guide (Cadence), a video, photo and document editor (Transformer) and a library idle game (Booking It). They show planning, decision-making, compliance, health information, AI solution design and creative tools, and are for individuals, small businesses and teams.
+
 **Built with:** JavaScript, TypeScript, React, Vite, Node.js, GitHub Actions for scheduled jobs and automated tests and deployment, GitHub Pages hosting, local-first storage, Canvas and browser media APIs, and the same accessibility testing.
 
 ---
