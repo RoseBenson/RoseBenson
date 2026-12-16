@@ -63,14 +63,6 @@ Two collections hold my recent work. Every app opens straight in the browser, wi
 ![Privacy by design](https://img.shields.io/badge/Privacy-Local--first-2E7D32?style=for-the-badge)
 ![Content Security Policy](https://img.shields.io/badge/Security-Content_Security_Policy-B71C1C?style=for-the-badge)
 
-### What a client can expect
-
-- **Private by design:** data stays on the user's own device, with no accounts, no tracking and a strict content-security policy.
-- **Accessible:** keyboard friendly, with reduced-motion support and, in most apps, high-contrast themes and automated checks against the WCAG guidelines.
-- **Well tested:** unit tests and browser-based end-to-end checks, with automated accessibility scans on most apps.
-- **Installable and offline:** plain web technology that works on a laptop, tablet or phone without a connection.
-- **Honest AI:** where an app suggests something, I say whether it comes from a model or from clear rules, and where it can be wrong.
-
 ---
 
 ## GitHub Stats
