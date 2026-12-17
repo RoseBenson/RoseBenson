@@ -1,6 +1,6 @@
 # Hi there, I'm Rose Benson 
 
-I'm a **Software, AI & Forward Deployment Engineer** with executive expertise in Applied AI Solutions Delivery. I am passionate about managing, building and maintaining clean, functional, and user-friendly applications; providing ideas from discovery to long term adoption, with a focus on providing technological solutions for teams and companies.
+I'm a **Software, AI & Forward Deployment Engineer** with executive expertise in Applied AI Solutions Delivery. I am passionate about producing outcomes, building and maintaining clean, functional, and user-friendly solutions; providing ideas from discovery to long term adoption, with a focus on implementing technological solutions for People, teams and  companies.
 ---
 
 ## About Me
