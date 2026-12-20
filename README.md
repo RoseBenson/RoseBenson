@@ -19,7 +19,7 @@ I'm a **Software, AI & Forward Deployment Engineer** with executive expertise in
 Two collections hold my recent work. Every app opens straight in the browser, with nothing to install and no sign-up, and each repository links to a live demo.
 
 ### [Education Technology Solutions](https://github.com/RoseBenson/edtech-solutions)
-**Four apps for schools, teachers and young learners:** a lesson planner, a marking and feedback assistant, a children's reading buddy and a quiz-and-revision game builder. They save teachers time on planning, marking and preparation, help children learn to read, and make revision more engaging. The apps can pass work to one another, for example a Rally quiz opens in Scaffold as a printable question set.
+**Five apps for schools, teachers and young learners:** a lesson planner, a marking and feedback assistant, a children's reading buddy, a quiz-and-revision game builder, and Accra Streets, a 3D map of Accra where Ghanaian children learn maths, money and reading in places they know. They save teachers time on planning, marking and preparation, help children learn to read, and make revision more engaging. The apps can pass work to one another, for example a Rally quiz opens in Scaffold as a printable question set.
 
 **Built with:** JavaScript (ES modules), HTML5, CSS3, installable offline apps (PWA and service workers), browser storage (localStorage and IndexedDB), a strict content-security policy, rule-based text analysis in place of AI services, a QR-code encoder written from scratch, and automated accessibility and end-to-end testing.
 
